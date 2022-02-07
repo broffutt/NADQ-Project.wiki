@@ -1,7 +1,8 @@
 # Welcome to the NADQ-Project wiki!
 
-## MVP List
 ### NADQ (Never A Dumb Question), a Quora clone, is a website for users to ask dumb questions, respond to dumb questions, and be free of judgement
+
+## MVP List
 
 1. New account creation, log in, log out, and guest/demo login
     - Users can sign up, log in, and log out.
