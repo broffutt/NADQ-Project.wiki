@@ -19,7 +19,7 @@ All users can view a sampling of the most recent dumb questions.
 
 4. Answers
 Logged in users can post dumb answers on dumb questions.
-Logged in users can edit and delete their own dumb answers.
+Logged in users can edit and delete their own dumb answers.\
 All users can view dumb answers on dumb questions.
 
 5. Search Questions
