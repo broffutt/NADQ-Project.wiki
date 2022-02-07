@@ -2,7 +2,7 @@
 
 This example will be based off of Quora.
 
-NADQ, a clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+NADQ (Never A Dumb Question), an improvement on Quora, is a social media application that allows users to publicly and shamelessly ask dumb questions to their hearts' content. 
 
 ## [Feature List](./MVP-Feature-List)
 
