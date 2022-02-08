@@ -54,10 +54,10 @@
 | ------------- | ------------- | ------------ |
 | id  | integer  | not null, primary key |
 | content | string | not null | 
-| answerId  | integer | not null, foreign key |
 | userId  | integer | not null, foreign key |
+| answerId  | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* `answerId` references `Answers` table
-* `userId` references `Users` table
+* `userId` references `Answers` table
+* `answerId` references `Users` table
