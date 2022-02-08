@@ -24,8 +24,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* `topicId` references `topics` table
-* `userId` references `users` table
+* `topicId` references `Topics` table
+* `userId` references `Users` table
 
 ## `Answers`
 | column name  | data type | details |
@@ -37,8 +37,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* `questionId` references `questions` table
-* `userId` references `users` table
+* `questionId` references `Questions` table
+* `userId` references `Users` table
 
 ## `Topics`
 | column name  | data type | details |
@@ -55,7 +55,9 @@
 | id  | integer  | not null, primary key |
 | content | string | not null | 
 | answerId  | integer | not null, foreign key |
+| userId  | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* `answerId` references `answers` table
+* `answerId` references `Answers` table
+* `userId` references `Users` table
