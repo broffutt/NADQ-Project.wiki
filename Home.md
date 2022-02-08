@@ -8,6 +8,6 @@ NADQ (Never A Dumb Question), an improvement on Quora, is a social media applica
 
 List of features needed for the minimum viable product, MVP
 
-## [Schema Database](./Database-Schema)
+## [Database Schema](./Database-Schema)
 
 Schema of the PostgresQL database
