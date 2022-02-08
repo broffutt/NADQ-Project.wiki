@@ -1,6 +1,6 @@
 # Database Schema
 
-## `users`
+## `Users`
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------ |
@@ -14,7 +14,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 
-## `questions`
+## `Questions`
 | column name  | data type | details |
 | ------------- | ------------- | ------------ |
 | id  | integer  | not null, primary key |
@@ -27,7 +27,7 @@
 * `topicId` references `topics` table
 * `userId` references `users` table
 
-## `answers`
+## `Answers`
 | column name  | data type | details |
 | ------------- | ------------- | ------------ |
 | id  | integer  | not null, primary key |
@@ -40,7 +40,7 @@
 * `questionId` references `questions` table
 * `userId` references `users` table
 
-## `topics`
+## `Topics`
 | column name  | data type | details |
 | ------------- | ------------- | ------------ |
 | id  | integer  | not null, primary key |
@@ -49,7 +49,7 @@
 | updated_at | datetime | not null |
 
 
-## `comments`
+## `Comments`
 | column name  | data type | details |
 | ------------- | ------------- | ------------ |
 | id  | integer  | not null, primary key |
