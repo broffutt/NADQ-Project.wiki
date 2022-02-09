@@ -41,4 +41,44 @@
             * So that I can easily log out to keep my information secure.
 
 
+## Questions
+
+### Create Questions
+* As a logged in user, I want to be able to post new questions.
+*
+*
+*
+
+### Read Questions
+* As a logged in/unregistered user, I want to be able to view questions/answers that are posted.
+
+### Delete Questions
+*As a logged in user, I want to be able to delete my questions that were previously posted. 
+
+
+## Answers/Comments
+
+### Create Answers/Comments
+* As a logged in user, I want to be able to create answers/comments to questions that have been posted.
+
+### Read Answers/Comments
+* As a logged in/unregistered user, I want to be able to view answers/comments to questions that have been posted.
+
+### Update Answers/Comments
+* As a logged in user, I want to be able to edit the answers/comments I have posted prior.
+
+### Delete Answers/Comments
+* As a logged in user, I want to be able to delete the answers/comments I have posted prior.
+
+
+## Search Questions
+
+### Read Questions
+* As a logged in/unregistered user, I want to be able to view questions/answers that are posted.
+
+
+## Tags
+
+### Read Tags
+* As a logged in user I would like to be able to search by topic/tag when looking for questions.
 
