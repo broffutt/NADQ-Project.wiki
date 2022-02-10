@@ -63,22 +63,22 @@
 
 ### Create Answers & Comments
 * As a logged in user, I want to be able to create answers and associated comments to questions that have been posted.
-    * I can answer questions/comment on answers and the page dynamically updates.
+    * I can answer questions and/or make comments on other's answers and have the page dynamically update.
         * So that I can share dumb facts and/or my dumb opinion!
 
 ### Read Answers & Comments
 * As a user, I want to be able to view answers and associated comments to questions that have been posted.
-    * I can view answers/comments on questions.
+    * I can view answers and associated comments on questions.
         * So that I view other peoples dumb facts and/or opinions!
 
 ### Update Answers & Comments
 * As a logged in user, I want to be able to edit the answers and associated comments I have posted prior.
-    * I can edit answers/comments I have posted prior and get redirected to the updated question page.
+    * I can edit answers and associated comments I have posted prior and get redirected to the updated question page.
         * So that I can share my even dumber opinion!
 
 ### Delete Answers & Comments
 * As a logged in user, I want to be able to delete the answers and associated comments I have posted prior.
-    * I can delete answers/comments I have posted and get redirected to the updated question page.
+    * I can delete answers and associated comments I have posted and get redirected to the updated question page.
         * So that I can remove my dumb fact and/or opinion!
 
 
@@ -94,6 +94,6 @@
 
 ### Read Tags
 * As a logged in user, I would like to be able to search by topic/tag when looking for questions.
-    * I can query tags/topics that relate to questions and get redirected to a page of questions associated with the topic/tag.
+    * I can query topics/tags that relate to questions and get redirected to a page of questions associated with the topic/tag.
         * So that I can view dumb questions by category!
 
