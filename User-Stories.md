@@ -45,7 +45,7 @@
 
 ### Create Questions
 * As a logged in user, I want to be able to post new questions.
-    * I can post new questions and get redirected to your question page.
+    * I can post new questions and get redirected to my question page.
         * So that I can share my dumb question!
             
 
