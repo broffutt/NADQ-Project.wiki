@@ -59,24 +59,24 @@
     * I can delete my questions and get redirected to my question page.
         * So that I can remove my dumb question and avoid shame!
 
-## Answers/Comments
+## Answers & Comments
 
-### Create Answers/Comments
+### Create Answers & Comments
 * As a logged in user, I want to be able to create answers and associated comments to questions that have been posted.
     * I can answer questions/comment on answers and the page dynamically updates.
         * So that I can share dumb facts and/or my dumb opinion!
 
-### Read Answers/Comments
+### Read Answers & Comments
 * As a user, I want to be able to view answers and associated comments to questions that have been posted.
     * I can view answers/comments on questions.
         * So that I view other peoples dumb facts and/or opinions!
 
-### Update Answers/Comments
+### Update Answers & Comments
 * As a logged in user, I want to be able to edit the answers and associated comments I have posted prior.
     * I can edit answers/comments I have posted prior and get redirected to the updated question page.
         * So that I can share my even dumber opinion!
 
-### Delete Answers/Comments
+### Delete Answers & Comments
 * As a logged in user, I want to be able to delete the answers and associated comments I have posted prior.
     * I can delete answers/comments I have posted and get redirected to the updated question page.
         * So that I can remove my dumb fact and/or opinion!
