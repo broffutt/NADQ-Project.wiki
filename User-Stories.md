@@ -50,7 +50,7 @@
             
 
 ### Read Questions
-* As a logged in/unregistered user, I want to be able to view questions and related answers that are posted.
+* As a user, I want to be able to view questions and related answers that are posted.
     * I can view questions that others have posted.
         * So that I can view other peoples dumb questions!
 
@@ -62,30 +62,30 @@
 ## Answers/Comments
 
 ### Create Answers/Comments
-* As a logged in user, I want to be able to create answers/comments to questions that have been posted.
-    * I can answer questions/comment on answers and dynamically updates the page.
-        * So that I can share dumb facts/my dumb opinion!
+* As a logged in user, I want to be able to create answers and associated comments to questions that have been posted.
+    * I can answer questions/comment on answers and the page dynamically updates.
+        * So that I can share dumb facts and/or my dumb opinion!
 
 ### Read Answers/Comments
-* As a logged in/unregistered user, I want to be able to view answers/comments to questions that have been posted.
-    * I can view answers/comments on questions and get redirected to the question page with the associated answer/comment.
-        * So that I view other peoples dumb facts/opinions!
+* As a user, I want to be able to view answers and associated comments to questions that have been posted.
+    * I can view answers/comments on questions.
+        * So that I view other peoples dumb facts and/or opinions!
 
 ### Update Answers/Comments
-* As a logged in user, I want to be able to edit the answers/comments I have posted prior.
+* As a logged in user, I want to be able to edit the answers and associated comments I have posted prior.
     * I can edit answers/comments I have posted prior and get redirected to the updated question page.
         * So that I can share my even dumber opinion!
 
 ### Delete Answers/Comments
-* As a logged in user, I want to be able to delete the answers/comments I have posted prior.
+* As a logged in user, I want to be able to delete the answers and associated comments I have posted prior.
     * I can delete answers/comments I have posted and get redirected to the updated question page.
-        * So that I can remove my dumb fact/opinion!
+        * So that I can remove my dumb fact and/or opinion!
 
 
 ## Search Questions
 
 ### Read Questions
-* As a logged in/unregistered user, I want to be able to view questions/answers that are posted.
+* As a user, I want to be able to view questions and associated answers that are posted.
     * I can query questions and get redirected to a list of associated questions.
         * So that I can view other's dumb questions!
 
@@ -93,7 +93,7 @@
 ## Tags
 
 ### Read Tags
-* As a logged in user I would like to be able to search by topic/tag when looking for questions.
-    * I can view tags/topics that relate to questions and get redirected to a page of questions associated with the topic/tag.
+* As a logged in user, I would like to be able to search by topic/tag when looking for questions.
+    * I can query tags/topics that relate to questions and get redirected to a page of questions associated with the topic/tag.
         * So that I can view dumb questions by category!
 
