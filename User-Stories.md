@@ -50,8 +50,8 @@
             
 
 ### Read Questions
-* As a logged in/unregistered user, I want to be able to view questions/answers that are posted.
-    * I can read/view questions that others have posted and get redirected to questions page.
+* As a logged in/unregistered user, I want to be able to view questions and related answers that are posted.
+    * I can view questions that others have posted.
         * So that I can view other peoples dumb questions!
 
 ### Delete Questions
