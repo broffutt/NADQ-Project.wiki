@@ -45,40 +45,55 @@
 
 ### Create Questions
 * As a logged in user, I want to be able to post new questions.
-*
-*
-*
+    * I can post new questions and get redirected to your question page.
+        * So that I can share my dumb question!
+            
 
 ### Read Questions
 * As a logged in/unregistered user, I want to be able to view questions/answers that are posted.
+    * I can read/view questions that others have posted and get redirected to questions page.
+        * So that I can view other peoples dumb questions!
 
 ### Delete Questions
-*As a logged in user, I want to be able to delete my questions that were previously posted. 
-
+* As a logged in user, I want to be able to delete my questions that were previously posted. 
+    * I can delete my questions and get redirected to my question page.
+        * So that I can remove my dumb question and avoid shame!
 
 ## Answers/Comments
 
 ### Create Answers/Comments
 * As a logged in user, I want to be able to create answers/comments to questions that have been posted.
+    * I can answer questions/comment on answers and dynamically updates the page.
+        * So that I can share dumb facts/my dumb opinion!
 
 ### Read Answers/Comments
 * As a logged in/unregistered user, I want to be able to view answers/comments to questions that have been posted.
+    * I can view answers/comments on questions and get redirected to the question page with the associated answer/comment.
+        * So that I view other peoples dumb facts/opinions!
 
 ### Update Answers/Comments
 * As a logged in user, I want to be able to edit the answers/comments I have posted prior.
+    * I can edit answers/comments I have posted prior and get redirected to the updated question page.
+        * So that I can share my even dumber opinion!
 
 ### Delete Answers/Comments
 * As a logged in user, I want to be able to delete the answers/comments I have posted prior.
+    * I can delete answers/comments I have posted and get redirected to the updated question page.
+        * So that I can remove my dumb fact/opinion!
 
 
 ## Search Questions
 
 ### Read Questions
 * As a logged in/unregistered user, I want to be able to view questions/answers that are posted.
+    * I can query questions and get redirected to a list of associated questions.
+        * So that I can view other's dumb questions!
 
 
 ## Tags
 
 ### Read Tags
 * As a logged in user I would like to be able to search by topic/tag when looking for questions.
+    * I can view tags/topics that relate to questions and get redirected to a page of questions associated with the topic/tag.
+        * So that I can view dumb questions by category!
 
