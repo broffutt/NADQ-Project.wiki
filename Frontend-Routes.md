@@ -1,49 +1,66 @@
 # User-facing routes
 
-## /login
+## `/login`
 
 ### Log in page
-This page displays a log in form
-    * GET /login
-    * POST /login
 
-## /signup
+This page displays a log in form
+
+* `GET /login`
+* `POST /login`
+
+## `/signup`
 
 ### Sign up page
+
 This page displays a sign up form
-    * GET /signup
-    * POST /signup
+* `GET /signup`
+* `POST /signup`
 
-## /
+## `/`
+
 This page displays a search bar, a navigation bar with login/signup and logout buttons, and a button on the left labeled "tags" to allow visitors to view all possible question topics/tags.
-    * GET / 
 
-## /questions
+* `GET /` 
+
+## `/questions`
+
 This page displays a list of the ten most recent questions, as well as a form with which a logged in user can pose a new question, and a navigation bar with login/signup and logout buttons.
-    * GET /questions
-    * POST /questions
 
-## /questions/:id
+* `GET /questions`
+* `POST /questions`
+
+## `/questions/:id`
+
 This page displays individual questions with associated answers (and comments on those answers), and a navigation bar with login/signup and logout buttons. If the logged in user owns the question, this page also displays a delete button. Logged in users can answer questions on this page, and can post comments on those answers. The logged in owners of the questions can delete them; logged in owners of answers and comments can also delete their respective answers and comments.
-    * GET /questions/:id
-    * DELETE /questions/:id
 
-## /questions/:id/answers
+* `GET /questions/:id`
+* `DELETE /questions/:id`
+
+## `/questions/:id/answers
+
 This page displays all answers to a given question, along with associated comments on those answers, and a navigation bar with login/signup and logout buttons. Logged in users can post answers to a given question here.
-    * GET /questions/:id/answers
-    * POST /questions/:id/answers
 
-## /answers/:id
+* `GET /questions/:id/answers`
+* `POST /questions/:id/answers`
+
+## `/answers/:id`
+
 This page displays a specific answer to a specific question, along with associated comments on the answer. Logged in users can edit and delete their answers.
-    * PUT /answers/:id
-    * DELETE /answers/:id
 
-## /answers/:id/comments
+* `PUT /answers/:id`
+* `DELETE /answers/:id`
+
+## `/answers/:id/comments`
+
 This page displays comments on a given answer. Users can view the answer and all associated comments. Logged in users can post new comments to the answer.
-    * GET answers/:id/comments
-    * POST answers/:id/comments
 
-## /comments/:id
+* `GET answers/:id/comments`
+* `POST answers/:id/comments`
+
+## `/comments/:id`
+
 This page allows logged in users to update and/or delete specific comments.
-    * PUT /comments/:id
-    * DELETE /comments/:id
+
+* `PUT /comments/:id`
+* `DELETE /comments/:id`
