@@ -37,7 +37,7 @@ This page displays individual questions with associated answers (and comments on
 * `GET /questions/:id`
 * `DELETE /questions/:id`
 
-## `/questions/:id/answers
+## `/questions/:id/answers`
 
 This page displays all answers to a given question, along with associated comments on those answers, and a navigation bar with login/signup and logout buttons. Logged in users can post answers to a given question here.
 
