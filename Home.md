@@ -16,3 +16,6 @@ List of user stories for each feature and their respective acceptance criteria
 
 Schema of the PostgresQL database
 
+## [Frontend Routes](./Frontend-routes)
+
+Routes that return an HTML page that the user can interact with
